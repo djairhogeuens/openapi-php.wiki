@@ -15,7 +15,7 @@ This page introduces the attributes provided by `openapi-php`. They are grouped 
 The documentation for each attribute is meant as an overview of its usage.
 Each attribute also has links to its PHP docs (both on the header and at the end of the overview).
 
-**For your convenience, the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/index.html) and [petstore sample](https://github.com/djairhogeuens/openapi-php/tree/main/example) are available as well.**
+**For your convenience, the [PHP docs](https://djairhogeuens.github.io/openapi-php/index.html) and [petstore sample](https://github.com/djairhogeuens/openapi-php/tree/main/example) are available as well.**
 
 At the very least:
 
@@ -82,7 +82,7 @@ Name | Description
 
 ## OpenAPI Attributes
 
-### [`#[OpenAPIDefinition]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-OpenAPIDefinition.html)
+### [`#[OpenAPIDefinition]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-OpenAPIDefinition.html)
 
 The `#[OpenAPIDefinition]` attribute may be used at class level to populate the definition-level fields of the OpenAPI document,
 as in the example below.
@@ -122,9 +122,9 @@ See also related attributes sections below.
     )]
 ```
 
-See the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-OpenAPIDefinition.html) for a complete list of supported properties.
+See the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-OpenAPIDefinition.html) for a complete list of supported properties.
 
-### [`#[Info]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Info-Info.html)
+### [`#[Info]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Info-Info.html)
 
 The `#[Info]` attribute may be used in [`OpenAPIDefinition::$info`](#operation) to populate
 the Info section of the OpenAPI document, as in the example below.
@@ -142,9 +142,9 @@ in the specification.
       )
 )]
 ```
-See the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Info-Info.html) for a complete list of supported properties.
+See the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Info-Info.html) for a complete list of supported properties.
 
-### [`#[Contact]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Info-Contact.html)
+### [`#[Contact]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Info-Contact.html)
 
 The `#[Contact]` attribute adds contact properties to the `#[Info]` section of an OpenAPI definition - corresponding to the [Contact](https://github.com/OAI/OpenAPI-Specification/blob/3.0.2/versions/3.0.2.md#contactObject) object in the specification, as in the example below:
 
@@ -160,9 +160,9 @@ The `#[Contact]` attribute adds contact properties to the `#[Info]` section of a
 )]
 ```
 
-See the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Info-Contact.html) for a list of supported properties.
+See the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Info-Contact.html) for a list of supported properties.
 
-### [`#[License]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Info-License.html)
+### [`#[License]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Info-License.html)
 
 The `#[License]` attribute adds license properties to the `#[Info]` section of an OpenAPI definition - corresponding to the [License](https://github.com/OAI/OpenAPI-Specification/blob/3.0.2/versions/3.0.2.md#licenseObject) object in the specification. As in the example above:
 
@@ -178,13 +178,13 @@ The `#[License]` attribute adds license properties to the `#[Info]` section of a
 )]
 ```
 
-See the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Info-License.html) for a list of supported properties.
+See the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Info-License.html) for a list of supported properties.
 
 ----
 
 ## Operation Attributes
 
-### [`#[Operation]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Operation.html)
+### [`#[Operation]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Operation.html)
 
 The attribute may be used to define a resource method as an OpenAPI Operation, and/or to define additional properties for the Operation.
 
@@ -301,10 +301,10 @@ The output for Example 2 would be:
           description: User not found
 ```
 
-**For further details about this attribute, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Operation.html)
+**For further details about this attribute, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Operation.html)
 and usage examples in [PetstoreApi](https://github.com/djairhogeuens/openapi-php/tree/main/example/OpenApi/Example/PetstoreApi.php)**
 
-### [`#[Parameter]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Parameter.html)
+### [`#[Parameter]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Parameter.html)
 
 The attribute may be used on a method parameter to define it as a parameter for the operation, and/or to define additional
 properties for the Parameter. It can also be used independently in  `Operation::$parameters` or at method level to add a
@@ -347,9 +347,9 @@ The output would be:
 For further method parameters bound to the request body, see [RequestBody](#requestbody) below.
 
 
-**For further details about this attribute, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Parameter.html).**
+**For further details about this attribute, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Parameter.html).**
 
-### [`#[RequestBody]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Parameters-RequestBody.html)
+### [`#[RequestBody]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Parameters-RequestBody.html)
 
 The attribute may be used on a method parameter to define it as the Request Body of the operation, and/or to define
 additional properties for such request body. It maps to [OpenAPI spec RequestBody](https://github.com/OAI/OpenAPI-Specification/blob/3.0.2/versions/3.0.2.md#requestBodyObject)
@@ -451,10 +451,10 @@ post:
       description: no description
 ```
 
-**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Parameters-RequestBody.html).**
+**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Parameters-RequestBody.html).**
 
 
-### [`#[ApiResponse]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Responses-ApiResponse.html)
+### [`#[ApiResponse]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Responses-ApiResponse.html)
 
 The attribute may be used at method level or as field of [`#[Operation]`](#operation) to define one or more responses of the Operation.
 It maps to [OpenAPI spec ApiResponse](https://github.com/OAI/OpenAPI-Specification/blob/3.0.2/versions/3.0.2.md#responseObject)
@@ -654,9 +654,9 @@ In this case the result would be:
         description: Invalid username/password supplied
 ```
 
-**For further details about this attribute, usage and edge cases, check out the PHP docs [`#[ApiResponse]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Responses-ApiResponse.html).**
+**For further details about this attribute, usage and edge cases, check out the PHP docs [`#[ApiResponse]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Responses-ApiResponse.html).**
 
-### [`#[Tag]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Tags-Tag.html)
+### [`#[Tag]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Tags-Tag.html)
 
 The attribute may be applied at class or method level, or in [`Operation::$tags`](#operation) to define tags for the
 single operation (when applied at method level) or for all operations of a class (when applied at class level).
@@ -757,10 +757,10 @@ tags:
 
 ```
 
-**For further details about this attribute, usage and edge cases, check out the PHP docs [`#[Tag]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Tags-Tag.html).**
+**For further details about this attribute, usage and edge cases, check out the PHP docs [`#[Tag]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Tags-Tag.html).**
 
 
-### [`#[Server]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Servers-Server.html)
+### [`#[Server]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Servers-Server.html)
 
 The attribute may be applied at class or method level, or in [`Operation::$servers`](#operation) to define servers for the
 single operation (when applied at method level) or for all operations of a class (when applied at class level).
@@ -941,9 +941,9 @@ servers:
 
 ```
 
-**For further details about this attribute, usage and edge cases, check out the PHP docs [`#[Server]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Servers-Server.html).**
+**For further details about this attribute, usage and edge cases, check out the PHP docs [`#[Server]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Servers-Server.html).**
 
-### [`#[Callback]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Callbacks-Callback.html)
+### [`#[Callback]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Callbacks-Callback.html)
 
 The attribute may be used at method level to add one ore more callbacks to the operation definition.
 
@@ -1035,9 +1035,9 @@ callbacks:
 
 ```
 
-**For further details about this attribute, usage and edge cases, check out the PHP docs [`#[Callback]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Callbacks-Callback.html).**
+**For further details about this attribute, usage and edge cases, check out the PHP docs [`#[Callback]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Callbacks-Callback.html).**
 
-### [`#[Link]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Links-Link.html)
+### [`#[Link]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Links-Link.html)
 
 The attribute may be applied in [ApiResponse::$links](#apiresponse) to add OpenAPI links to a response.
 
@@ -1126,13 +1126,13 @@ paths:
 
 ```
 
-**For further details about this attribute, usage and edge cases, check out the PHP docs [`#[Link]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Links-Link.html).**
+**For further details about this attribute, usage and edge cases, check out the PHP docs [`#[Link]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Links-Link.html).**
 
 ----
 
 ## Media Attributes
 
-### [`#[Schema]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Media-Schema.html)
+### [`#[Schema]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Media-Schema.html)
 
 
 The attribute may be used to define a Schema for a set of elements of the OpenAPI spec, and/or to define additional
@@ -1183,9 +1183,9 @@ And/Or in the `schema` field of `#[Parameter]`, `#[Header]` or `#[Content]` attr
                    )]
 ```
 
-**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Media-Schema.html).**
+**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Media-Schema.html).**
 
-### [`#[ArraySchema]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Media-ArraySchema.html)
+### [`#[ArraySchema]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Media-ArraySchema.html)
 
 The attribute may be used to define a schema of type "array" for a set of elements of the OpenAPI spec, and/or to define additional
 properties for the schema. It is applicable e.g. to parameters, schema classes (aka "models"), properties of such
@@ -1265,10 +1265,10 @@ components:
 
 ```
 
-**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Media-ArraySchema.html).**
+**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Media-ArraySchema.html).**
 
 
-### [`#[Content]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Media-Content.html)
+### [`#[Content]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Media-Content.html)
 
 
 The attribute may be used to define the content/media type  of a parameter, request or response, by definining it as field
@@ -1296,13 +1296,13 @@ responses:
 
 ```
 
-**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Media-Content.html).**
+**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Media-Content.html).**
 
 ----
 
 ## Security Attributes
 
-###  [`#[SecurityScheme]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Security-SecurityScheme.html)
+###  [`#[SecurityScheme]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Security-SecurityScheme.html)
 
 The attribute may be used at class level (also on multiple classes) to add securitySchemes to spec components section.
 
@@ -1337,10 +1337,10 @@ components:
 
 ```
 
-**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Security-SecurityScheme.html).**
+**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Security-SecurityScheme.html).**
 
 
-###  [`#[SecurityRequirement]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Security-SecurityRequirement.html)
+###  [`#[SecurityRequirement]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Security-SecurityRequirement.html)
 
 The attribute may be applied at class or method level, or in [Operation::$security](#operation) to define security requirements
 for the single operation (when applied at method level) or for all operations of a class (when applied at class level).
@@ -1413,17 +1413,17 @@ components:
 
 ```
 
-**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Security-SecurityRequirement.html).**
+**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Security-SecurityRequirement.html).**
 
 ----
 
 ## Extensions Attributes
 
-### [`#[Extension]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Extensions-Extension.html)
+### [`#[Extension]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Extensions-Extension.html)
 
 The extension attribute allows adding  [vendor extensions](https://github.com/OAI/OpenAPI-Specification/blob/3.0.2/versions/3.0.2.md#specificationExtensions) to an OpenAPI definition.
 
-### [`#[ExtensionProperty]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Extensions-ExtensionProperty.html)
+### [`#[ExtensionProperty]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Extensions-ExtensionProperty.html)
 
 An individual property within an extension - see previous [`#[Extension]`](#extension) section for examples.
 
@@ -1452,7 +1452,7 @@ x-codes:
 
 ## Other Attributes
 
-###  [`#[Hidden]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Hidden.html)
+###  [`#[Hidden]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Hidden.html)
 
 Marks a given resource, class or bean type as hidden, skipping while reading / resolving.
 
@@ -1521,9 +1521,9 @@ components:
 
 ```
 
-**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-Hidden.html).**
+**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-Hidden.html).**
 
-###  [`#[ExternalDocumentation]`](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-ExternalDocumentation.html)
+###  [`#[ExternalDocumentation]`](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-ExternalDocumentation.html)
 
 The attribute may be used at method level or as field of [Operation::$externalDocs](#operation) to add a reference to an external resource for
 extended documentation of an `Operation`.
@@ -1595,4 +1595,4 @@ components:
 
 ```
 
-**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/docs/classes/OpenApi-Attributes-ExternalDocumentation.html).**
+**For further details about this attribute, usage and edge cases, check out the [PHP docs](https://djairhogeuens.github.io/openapi-php/classes/OpenApi-Attributes-ExternalDocumentation.html).**
