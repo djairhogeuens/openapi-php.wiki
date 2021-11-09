@@ -1,5 +1,3 @@
-# Open API Specification Attributes
-
 In order to generate the OpenAPI documentation, `openapi-php` offers a set of attributes to declare and manipulate the output.
 The core output is compliant with [OpenAPI Specification](https://github.com/OAI/OpenAPI-Specification/blob/3.0.2/versions/3.0.2.md).
 A user is not required to be familiar with the full aspects of the OpenAPI Specification in order to use it, but as a reference it may answer a few questions regarding the generated output.
